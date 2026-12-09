@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-01T07:45:31 GMT+05:45" name="Surefire suite" finished-at="2026-12-01T07:45:31 GMT+05:45" duration-ms="66">
+    <groups>
+    </groups>
+    <test started-at="2026-12-01T07:45:31 GMT+05:45" name="Surefire test" finished-at="2026-12-01T07:45:31 GMT+05:45" duration-ms="66">
+      <class name="snapshot.seleniumproject.NewTest">
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:snapshot.seleniumproject.NewTest@36f0f1be]" started-at="2026-12-01T07:45:31 GMT+05:45" name="beforeMethod" finished-at="2026-12-01T07:45:31 GMT+05:45" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="f()[pri:0, instance:snapshot.seleniumproject.NewTest@36f0f1be]" started-at="2026-12-01T07:45:31 GMT+05:45" name="f" finished-at="2026-12-01T07:45:31 GMT+05:45" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- f -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:snapshot.seleniumproject.NewTest@36f0f1be]" started-at="2026-12-01T07:45:31 GMT+05:45" name="afterMethod" finished-at="2026-12-01T07:45:31 GMT+05:45" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+      </class> <!-- snapshot.seleniumproject.NewTest -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
