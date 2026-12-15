@@ -3,6 +3,7 @@
   <test name="Test">
     <classes>
       <class name="snapshot.seleniumproject.NewTest"/>
+      <class name="snapshot.seleniumproject.LoginTest"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
