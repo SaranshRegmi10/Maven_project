@@ -23,6 +23,7 @@ public class LoginTest {
 		username_field.sendKeys("testmorning");
 		password_field = driver.findElement(By.id("loginpassword"));
 		password_field.sendKeys("test123");
+		System.out.println("Login Test");
 		login_button = driver.findElement(By.xpath("//*[@id=\"logInModal\"]/div/div/div[3]/button[2]"));
 		login_button.click();
 		
